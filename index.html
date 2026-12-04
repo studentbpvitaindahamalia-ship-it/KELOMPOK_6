@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MEDIA LAB V2</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="stayle.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 MEDIA LAB</h1>
+    <p>Digital Multimedia Management System</p>
+</header>
+
+<div class="main">
+
+    <aside class="sidebar">
+        <h3>MEDIA MENU</h3>
+
+        <button class="active" data-page="dashboard">
+            🏠 Dashboard
+        </button>
+
+        <button data-page="video">
+            🎬 Video
+        </button>
+
+        <button data-page="audio">
+            🎵 Audio
+        </button>
+
+        <button data-page="gambar">
+            🖼️ Galeri Gambar
+        </button>
+    </aside>
+
+    <main class="content">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="panel active">
+
+            <h2>Dashboard Multimedia</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Video</h3>
+                    <p id="totalVideo">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Audio</h3>
+                    <p id="totalAudio">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Gambar</h3>
+                    <p id="totalGambar">0</p>
+                </div>
+
+            </div>
+
+            <div class="media-box">
+                <h3>Selamat Datang di MEDIA LAB</h3>
+                <br>
+                <p>
+                    Sistem multimedia digital untuk menampilkan,
+                    mengelola, dan memutar video, audio,
+                    serta gambar.
+                </p>
+                <br>
+                <p>Silakan pilih menu di sebelah kiri.</p>
+            </div>
+
+        </section>
+
+        <!-- VIDEO -->
+        <section id="video" class="panel">
+
+            <h2>Video Player</h2>
+
+            <div class="upload">
+                <h3>Upload Video</h3>
+
+                <input type="file"
+                       accept="video/*"
+                       multiple
+                       id="videoInput">
+            </div>
+
+            <input class="search"
+                   placeholder="Cari video..."
+                   data-search="video">
+
+            <div class="gallery" id="videoGallery"></div>
+
+        </section>
+
+        <!-- AUDIO -->
+        <section id="audio" class="panel">
+
+            <h2>Audio Player</h2>
+
+            <div class="upload">
+                <h3>Upload Audio</h3>
+
+                <input type="file"
+                       accept="audio/*"
+                       multiple
+                       id="audioInput">
+            </div>
+
+            <input class="search"
+                   placeholder="Cari audio..."
+                   data-search="audio">
+
+            <div class="gallery" id="audioGallery"></div>
+
+        </section>
+
+        <!-- GAMBAR -->
+        <section id="gambar" class="panel">
+
+            <h2>Galeri Gambar</h2>
+
+            <div class="upload">
+                <h3>Upload Gambar</h3>
+
+                <input type="file"
+                       accept="image/*"
+                       multiple
+                       id="gambarInput">
+            </div>
+
+            <input class="search"
+                   placeholder="Cari gambar..."
+                   data-search="gambar">
+
+            <div class="gallery" id="gambarGallery"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    <p>© 2026 MEDIA LAB | Multimedia Digital</p>
+    <p>HTML • CSS • JavaScript</p>
+</footer>
+
+<!-- Menghubungkan JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
